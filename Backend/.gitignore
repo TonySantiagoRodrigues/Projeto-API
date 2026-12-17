@@ -6,3 +6,8 @@ node_modules/
 
 # Arquivo de saída da documentação Swagger
 swagger/swagger_output.json
+
+# Arquivos locais de configuração; mantenha apenas o modelo sem segredos.
+.env
+.env.*
+!.env.example
